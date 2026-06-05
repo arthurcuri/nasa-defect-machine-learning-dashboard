@@ -1,0 +1,13 @@
+[project]
+name = "nasa-dashboard"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.4.6",
+    "polars>=1.41.2",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.17.1",
+    "streamlit>=1.38,<1.45",
+    "streamlit-echarts>=0.4,<0.6",
+]
